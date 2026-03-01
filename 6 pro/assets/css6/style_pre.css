@@ -1,0 +1,55 @@
+body{
+    background-color: black;           
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+h1{
+    color: white;
+}
+table{
+  border: 1px solid white ;
+  border-collapse: collapse;
+  padding: 8px 12px;
+  color:white ;
+  
+}
+td{
+    width: 80px; 
+    height: 80px;
+    border: 1px solid white ;
+    border-collapse: collapse;
+    padding: 8px 12px; 
+}
+.pintado{
+    background-color: yellow;
+}
+button {
+    padding: 50px 80px;
+    font-size: 25px;
+    background-color: #10038d;
+    color: white;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+    margin: 10px;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #2927ae;
+}
+
+button:active {
+    transform: scale(2);
+}
+#tablagod{
+  border: 1px solid rgb(5, 65, 232) ;
+  border-collapse: collapse;
+  padding: 8px 12px;
+  color:white ;
+  background-color: rgb(3, 121, 81);
+}
+
+        

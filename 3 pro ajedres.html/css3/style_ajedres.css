@@ -1,0 +1,156 @@
+body{
+    background-image:url(https://static.vecteezy.com/system/resources/previews/015/601/447/non_2x/wood-dark-varnish-background-free-photo.jpg);
+    background-size:cover;
+    background-position:center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+}
+h1{
+    font-size: 50px;
+    text-align: center;
+    color: #ffffff;
+    margin: 70px 100px;
+    margin-bottom :0;
+}
+.nav{
+    position: center;
+    top: 0 px;
+    left: 0px;
+    width:100%;
+    background:#936900 ;
+    padding: 15px 35px;
+    box-shadow:0 8px 12px rgba rgb(159, 125, 13);
+    z-index:1000; 
+    gap:40px;
+}
+.contenedor-nav{
+    padding: 40px 160px;
+    position: center;
+    max-width: 1200px;
+    margin: 1px auto;
+    display: flex;
+    justify-content: center;
+    gap:50px;
+    backdrop-filter: blur(5px);
+
+}
+.boton-nav{
+    display:inline-block;
+    padding:20px 40px;
+    background-color:rgb(244, 195, 73);
+    color:rgb(120, 60, 0);
+    text-decoration:none;
+    font-size:22px;
+    border-radius:8px ;
+    transition: background-color 0.6s;
+}
+.boton-nav:hover{
+    background-color: #c48c00;
+    transform:scale(0.9);
+}
+.tablero{
+    width: 30%;
+    max-width: 400px;
+    margin: 2px auto;
+    border: 4px rgba(255, 255, 255, 0);
+    border-collapse: collapse ;
+    background-color: #ffffff00;
+    color: hsl(0, 0%, 100%);
+}
+.casilla{
+    width: 10%;
+    height: 60px;
+    border: 1px black;
+    vertical-align: middle;
+    padding: 0;
+    border: 1px solid rgb(29, 18, 1);
+}
+.blanca{
+    background-color:rgb(214, 132, 0) ;
+
+}
+.negra{
+    background-color: rgb(28, 26, 26);
+}
+.ficha{
+    width: 60px;
+    height: auto;
+    transition: 0.3s;
+}
+.ficha:hover{
+    transform: scale(1.4)
+}
+.legenda{
+    width: 10%;
+    height: 60px;
+    border: 1px black;
+    vertical-align: middle;
+    padding: 0;
+    border: 1px solid rgb(255, 255, 255);
+}
+.modal{
+    display: none;
+    position: fixed;
+    z-index: 2000;
+    left: 0; top: 0;
+    width: 100%; height: 100%;
+    background-color: rgba(0,0,0,0.9);
+    animation: fadeIn 0.4s;
+}
+
+.modal-contenido {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+    padding: 50px ;
+    border-radius: 20px;
+    text-align: center;
+    max-width: 400px;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.7);
+    border: 4px solid gold;
+}
+.modal-contenido img {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    border: 8px solid #fff;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+    margin-bottom: 20px;
+}
+
+.modal-contenido h2 {
+    color: gold;
+    margin: 15px 0;
+    font-size: 2.2em;
+}
+
+.modal-contenido p {
+    color: white;
+    font-size: 1.1em;
+    line-height: 1.6;
+}
+#cerrar{
+    position: absolute;
+    top: 12px;
+    right: 20px;
+    color: white;
+    font-size: 25px;
+    font-weight: bold;
+    cursor: pointer;
+}
+@media (max-width: 400px) {
+    .contenedor {
+        padding: 70px 15px 30px 15px;
+    }
+    .casilla {
+        height: 30px;
+    }
+    .ficha {
+        max-width: 40px;
+    }
+    .legenda{
+        max-width: 40px;
+    }
+}

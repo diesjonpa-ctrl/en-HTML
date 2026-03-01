@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="assets/css6/style_pre.css">
+</head>
+<body>
+    <h1>juanito god</h1>
+    <table id="tabla">
+        <tr>
+            <td class="pintado"></td>
+            <td id="bacio"></td>
+            <td id="bacio"></td>
+            <td id="bacio"></td>
+        </tr>
+        <tr>
+            <td id="bacio"></td>
+            <td id="bacio"></td>
+            <td id="bacio"></td>
+            <td id="bacio"></td>
+        </tr>
+        <tr>
+            <td id="bacio"></td>
+            <td id="bacio"></td>
+            <td id="bacio"></td>
+            <td id="bacio"></td>
+        </tr>
+        <tr>
+            <td id="bacio"></td>
+            <td id="bacio"></td>
+            <td id="bacio"></td>
+            <td id="bacio"></td>
+        </tr>
+    </table>
+     <button onclick="moverCuadro()">muevelo</button>
+    <script>
+        function moverCuadro() {
+            const celdas = document.getElementById("bacio");
+            const celdasArray = Array.from(celdas);
+            
+            celdasArray.forEach(celda => celda.classList.remove('pintado'));
+            const indiceAleatorio = Math.floor(Math.random() * celdasArray.length);
+            celdasArray[indiceAleatorio].classList.add('pintado');
+        }
+    </script>
+        <table id="tablagod">
+        <tr>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+        </tr>
+        <tr>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+        </tr>
+        <tr>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+        </tr>
+        <tr>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+        </tr>
+                <tr>
+            <td></td>
+            <td></td>
+            <td></td>
+            <td></td>
+        </tr>
+    </table>
+    <button onclick="cambiaa()" id="pura paja">tocame baboso</button>
+    <script>
+        let tabla_god = document.getElementById ("tablagod")
+        let pura_droga = document.getElementsById ("pura paja");
+            pura_droga.addEventListener("click", function cambiaa(){
+                tabla_god.style.backgroundColor = "red";
+                tabla_god.style.border = "1px solid rgb(5, 65, 232)"
+                alert("¡Acción ejecutada con éxito!");
+                alert("jodete baboso" );
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="recursos_graficos/css1/css_de_practicas.css">
+</head>
+<body>
+    <h1>DISEÑOS DISTINTOS</h1>     
+    <button onclick="corrida_de_colores('2739362_zoidng_homero-chino.png','yellow')" class="boton_pe" id="amarillo" >amarillo</button>
+    <button onclick="corrida_de_colores('Angron_Arcas_del_Augurio_93Fn.webp','red')" class="boton_pe" id="rojo">rojo</button>
+    <button onclick="corrida_de_colores('Mortarion-1.jpg','green')" class="boton_pe" id="verde">verde</button>
+    <button onclick="corrida_de_colores('Magnus_the_RedART1.webp','blue')" class="boton_pe" id="azul">azul</button> 
+    <button onclick="corrida_de_colores('Primarchs_Perturabo_coverart.webp','gray')" class="boton_pe" id="gris">gris</button> 
+    <button onclick="corrida_de_colores('huntleo.jpg','brown')" class="boton_pe" id="marron">marron</button>
+    <script src="codigo.js">
+    </script> 
+    <table>
+        <tr>
+            <td colspan="4">
+                <input type="text" id="RESP" readonly>
+            </td>
+        </tr>
+        <tr>
+            <td><button class="elementos_CALC">1</button></td>
+            <td><button class="elementos_CALC">2</button></td>
+            <td><button class="elementos_CALC">3</button></td>
+            <td><button class="elementos_CALC_operador">+</button></td>
+        </tr>
+        <tr>
+            <td><button class="elementos_CALC">4</button></td>
+            <td><button class="elementos_CALC">5</button></td>
+            <td><button class="elementos_CALC">6</button></td>
+            <td><button class="elementos_CALC_operador">-</button></td>
+        </tr>
+        <tr>
+            <td><button class="elementos_CALC">7</button></td>
+            <td><button class="elementos_CALC">8</button></td>
+            <td><button class="elementos_CALC">9</button></td>
+            <td><button class="elementos_CALC_operador">*</button></td>
+        </tr>
+        <tr>
+            <td><button class="elementos_CALC">0</button></td>
+            <td><button class="elementos_CALC">.</button></td>
+            <td id="ejecutor"><button class="elementos_CALC">C</button></td>
+            <td><button class="elementos_CALC_operador">/</button></td>
+        </tr>
+        <tr>
+            <td><button class="elementos_CALC">(</button></td>
+            <td><button class="elementos_CALC">)</button></td>
+            <td id="igual" colspan="2"><button class="elementos_CALC_operador">=</button></td>
+        </tr>
+    </table>
+</body>
+</html>

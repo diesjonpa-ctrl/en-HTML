@@ -1,0 +1,71 @@
+       body {
+           background: linear-gradient(to bottom, rgb(21, 149, 21), rgb(0, 50, 0));
+           position: relative;
+           min-height: 100vh;
+           text-align: center;
+       }
+
+       img {
+           border: 6px solid white;
+           border-radius: 10px;
+
+       }
+
+       table {
+           background-color: rgb(52, 176, 21);
+           border-collapse: collapse;
+           width: 65%;
+           margin: 35px auto;
+
+       }
+
+       th,
+       td {
+
+           border: 4px solid rgb(0, 0, 0);
+           padding: 8px;
+           text-align: left;
+           border-radius: 4px;
+           font-family: serif;
+       }
+
+       td {
+           background-color: rgba(0, 182, 0, 0.479);
+       }
+
+       th {
+           border-color: rgb(0, 0, 0);
+           color: rgb(0, 0, 0);
+       }
+
+       .boton {
+           display: inline-block;
+           background-color: rgb(0, 79, 0);
+           color: white;
+           text-decoration: none;
+           border-radius: 9px;
+           text-align: center;
+       }
+
+       .boton:hover {
+           background-color: rgb(2, 70, 2);
+           color: rgb(0, 214, 57);
+       }
+
+       nav {
+           display: flex;
+           justify-content: center;
+           gap: 20px;
+           margin-top: 40px;
+           margin-bottom: 40px;
+       }
+
+       #boton1 {
+           padding: 10px 22px;
+           font-size: 16px;
+       }
+
+       #boton2 {
+           padding: 10px 20px;
+           font-size: 16px;
+       }

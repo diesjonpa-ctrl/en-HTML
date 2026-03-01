@@ -1,0 +1,88 @@
+        body{
+            background-color: #d0d0d0;
+            color: rgb(178, 107, 0);
+            text-align: center;        
+            margin: 0;
+            font-family:Arial,sans-serif;
+            position:absolute;
+            min-height: 100vh;
+            padding: 1000; 
+        }
+        .contenedor{
+            min-width:100vh - 1000px;    
+            margin:0 auto ;
+            min-height:100%; 
+        }        
+        nav {
+            position: center;
+            top:0px;
+            left:0px;
+            width:100%;
+            background:#000000 ;
+            padding:20px 1px;
+            box-shadow:0 4px 30px rgba rgb(228, 228, 207);
+            z-index:1000;    
+        }
+        .nav-conteiner{
+            position: center;
+            max-width:1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content:center;
+            gap:20px;
+        }
+        .nav-boton{
+            display:inline-block;
+            padding:15px 25px;
+            background-color:rgb(255,191,0);
+            color:rgb(81, 81, 81);
+            text-decoration:none;
+            border-radius: 10px;
+            font-size:20px;
+            transition:background-color 0.8s;
+        }
+        .nav-boton:hover{
+            background-color:#ffca2a;
+
+        }
+        @media(max-width:600px){
+            .nav-conteiner{
+                flex-direction:column;
+                align-items:center;
+            }
+            .nav-boton{
+                width:50%;
+                text-align:center;                
+            }
+            .contenedor{
+                padding:15px;
+            }
+        }
+        .footer{
+            text-align: left;
+            background-color: #000000;
+            color: rgb(255, 253, 253);
+            text-align: center;
+        }
+        .footer-conteiner{
+            max-width: 0px;
+            max-height: 800px;
+
+            padding: auto;
+            margin: 0 auto;
+            display:flex;
+            justify-content: end;
+            gap: 100px;
+        }
+        @media(max-width:800px){
+            .footer-conteiner{
+                flex-direction:column;
+            }
+            .contenedor{
+                padding: 5px;
+            }
+        }
+        script{
+            color:rgb(239, 235, 4);
+        }    
+
